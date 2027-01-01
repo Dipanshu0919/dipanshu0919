@@ -96,14 +96,14 @@ class Dipanshu:
 
 <div align="center">
 
-<img src="http://github-profile-summary-cards.vercel.app/api/cards/stats?username=dipanshu0919&theme=tokyonight" />
-<img src="http://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=dipanshu0919&theme=tokyonight&utcOffset=5.3" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=dipanshu0919&theme=tokyonight" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=dipanshu0919&theme=tokyonight&utcOffset=5.3" />
 
 </div>
 
 <div align="center">
 
-<img src="http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=dipanshu0919&theme=tokyonight" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=dipanshu0919&theme=tokyonight" />
 
 </div>
 
