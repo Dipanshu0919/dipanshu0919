@@ -157,34 +157,34 @@ Sunday                   164 commits         ████░░░░░░░�
 🕑︎ Time Zone: Asia/Kolkata
 
 💬 Programming Languages: 
-Other                    4 hrs 44 mins       ███████████░░░░░░░░░░░░░░   44.44 % 
-Python                   2 hrs 46 mins       ██████░░░░░░░░░░░░░░░░░░░   25.97 % 
-CSS                      1 hr 41 mins        ████░░░░░░░░░░░░░░░░░░░░░   15.79 % 
-Bash                     1 hr 7 mins         ███░░░░░░░░░░░░░░░░░░░░░░   10.51 % 
-JavaScript               5 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.91 % 
+Other                    3 hrs 48 mins       ██████████░░░░░░░░░░░░░░░   39.24 % 
+Python                   2 hrs 46 mins       ███████░░░░░░░░░░░░░░░░░░   28.63 % 
+CSS                      1 hr 41 mins        ████░░░░░░░░░░░░░░░░░░░░░   17.41 % 
+Bash                     1 hr 7 mins         ███░░░░░░░░░░░░░░░░░░░░░░   11.59 % 
+JavaScript               5 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.00 % 
 
 🔥 Editors: 
-Antigravity IDE          5 hrs 19 mins       ████████████░░░░░░░░░░░░░   49.84 % 
-Antigravity              4 hrs               █████████░░░░░░░░░░░░░░░░   37.52 % 
-Copilot CLI              45 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.09 % 
-Copilot                  13 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.11 % 
-Antigravity Desktop      10 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.68 % 
+Antigravity IDE          5 hrs 19 mins       ██████████████░░░░░░░░░░░   54.96 % 
+Antigravity              3 hrs 2 mins        ████████░░░░░░░░░░░░░░░░░   31.46 % 
+Copilot CLI              45 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.82 % 
+Copilot                  13 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.33 % 
+Antigravity Desktop      10 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.85 % 
 
 🐱‍💻 Projects: 
-smartgovernance          8 hrs 31 mins       ████████████████████░░░░░   79.83 % 
-institute                42 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.62 % 
-Casual Greeting.md       42 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.56 % 
-settings.json            14 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.30 % 
-institue                 14 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.29 % 
+smartgovernance          8 hrs 31 mins       ██████████████████████░░░   88.02 % 
+institute                42 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.30 % 
+institue                 14 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.53 % 
+ShellMan                 9 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.59 % 
+Unknown Project          3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.56 % 
 
 💻 Operating System: 
-Linux                    10 hrs 40 mins      █████████████████████████   100.00 % 
+Linux                    9 hrs 41 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 10 hrs 20 mins (96.85%)
+⏱ AI Coding Time: 9 hrs 22 mins (96.87%)
 
 ✍️ 1,359 lines written by AI, 5 lines written by hand (99.63% AI-written)
 
@@ -192,7 +192,7 @@ Linux                    10 hrs 40 mins      ███████████�
 
 💵 $1.38 Estimated AI Cost This Week
 
-🧠 9 AI Sessions, 155 AI Prompts
+🧠 8 AI Sessions, 145 AI Prompts
 
 GPT                      1,359 lines         █████████████████████████   100.00 % 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
@@ -200,8 +200,8 @@ Antigravity-Desktop      0 lines             ░░░░░░░░░░░�
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 99.63% of written lines came from AI
-📄 Detailed Prompter — average 560 characters per prompt
-🔁 Iterative Prompter — average 17 prompts per session
+📄 Detailed Prompter — average 536 characters per prompt
+🔁 Iterative Prompter — average 18 prompts per session
 🔍 Hands-On Reviewer — 70.08% of changed lines were hand-edited
 ```
 
@@ -218,7 +218,7 @@ CSS                      1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 01/01/2027 17:14:25 UTC
+ Last Updated on 01/01/2027 23:26:34 UTC
 <!--END_SECTION:waka-->
 
 ---
